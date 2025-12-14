@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%);
+    min-height: 100vh;
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g transform="translate(4,4)"><ellipse cx="6" cy="4" rx="3" ry="4" fill="%23ec4899"/><ellipse cx="18" cy="4" rx="3" ry="4" fill="%23ec4899"/><ellipse cx="12" cy="12" rx="5" ry="6" fill="%23ec4899"/><ellipse cx="3" cy="16" rx="2.5" ry="3" fill="%23ec4899"/><ellipse cx="21" cy="16" rx="2.5" ry="3" fill="%23ec4899"/><ellipse cx="6" cy="3" rx="2" ry="2.5" fill="%23f472b6"/><ellipse cx="18" cy="3" rx="2" ry="2.5" fill="%23f472b6"/><ellipse cx="12" cy="10" rx="3.5" ry="4" fill="%23f472b6"/><ellipse cx="3" cy="15" rx="1.5" ry="2" fill="%23f472b6"/><ellipse cx="21" cy="15" rx="1.5" ry="2" fill="%23f472b6"/></g></svg>') 16 16, auto;
+  }
+  
+  * {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g transform="translate(4,4)"><ellipse cx="6" cy="4" rx="3" ry="4" fill="%23ec4899"/><ellipse cx="18" cy="4" rx="3" ry="4" fill="%23ec4899"/><ellipse cx="12" cy="12" rx="5" ry="6" fill="%23ec4899"/><ellipse cx="3" cy="16" rx="2.5" ry="3" fill="%23ec4899"/><ellipse cx="21" cy="16" rx="2.5" ry="3" fill="%23ec4899"/><ellipse cx="6" cy="3" rx="2" ry="2.5" fill="%23f472b6"/><ellipse cx="18" cy="3" rx="2" ry="2.5" fill="%23f472b6"/><ellipse cx="12" cy="10" rx="3.5" ry="4" fill="%23f472b6"/><ellipse cx="3" cy="15" rx="1.5" ry="2" fill="%23f472b6"/><ellipse cx="21" cy="15" rx="1.5" ry="2" fill="%23f472b6"/></g></svg>') 16 16, auto;
+  }
+}
+
+@layer components {
+  .cat-shadow {
+    box-shadow: 0 10px 25px rgba(236, 72, 153, 0.2);
+  }
+  
+  /* Hover states for interactive elements */
+  button:hover, 
+  input:hover, 
+  textarea:hover, 
+  label:hover,
+  .interactive:hover {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g transform="translate(2,2)"><ellipse cx="6" cy="4" rx="3.5" ry="4.5" fill="%23be185d"/><ellipse cx="18" cy="4" rx="3.5" ry="4.5" fill="%23be185d"/><ellipse cx="12" cy="12" rx="6" ry="7" fill="%23be185d"/><ellipse cx="3" cy="16" rx="3" ry="3.5" fill="%23be185d"/><ellipse cx="21" cy="16" rx="3" ry="3.5" fill="%23be185d"/><ellipse cx="6" cy="3" rx="2.5" ry="3" fill="%23ec4899"/><ellipse cx="18" cy="3" rx="2.5" ry="3" fill="%23ec4899"/><ellipse cx="12" cy="10" rx="4" ry="5" fill="%23ec4899"/><ellipse cx="3" cy="15" rx="2" ry="2.5" fill="%23ec4899"/><ellipse cx="21" cy="15" rx="2" ry="2.5" fill="%23ec4899"/></g></svg>') 16 16, pointer !important;
+  }
+  
+  /* Text selection cursor */
+  input[type="text"]:focus,
+  textarea:focus {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g transform="translate(4,4)"><ellipse cx="6" cy="4" rx="3" ry="4" fill="%23ec4899"/><ellipse cx="18" cy="4" rx="3" ry="4" fill="%23ec4899"/><ellipse cx="12" cy="12" rx="5" ry="6" fill="%23ec4899"/><ellipse cx="3" cy="16" rx="2.5" ry="3" fill="%23ec4899"/><ellipse cx="21" cy="16" rx="2.5" ry="3" fill="%23ec4899"/><ellipse cx="6" cy="3" rx="2" ry="2.5" fill="%23f472b6"/><ellipse cx="18" cy="3" rx="2" ry="2.5" fill="%23f472b6"/><ellipse cx="12" cy="10" rx="3.5" ry="4" fill="%23f472b6"/><ellipse cx="3" cy="15" rx="1.5" ry="2" fill="%23f472b6"/><ellipse cx="21" cy="15" rx="1.5" ry="2" fill="%23f472b6"/><rect x="11" y="6" width="2" height="12" fill="%23be185d"/></g></svg>') 16 16, text;
+  }
+}
